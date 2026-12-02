@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/hari666krishna/DSA/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/hari666krishna/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/hari666krishna/DSA/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/hari666krishna/DSA/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/hari666krishna/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0867-transpose-matrix](https://github.com/hari666krishna/DSA/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/hari666krishna/DSA/tree/master/0875-koko-eating-bananas) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/hari666krishna/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/hari666krishna/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/hari666krishna/DSA/tree/master/0085-maximal-rectangle) |
+| [0735-asteroid-collision](https://github.com/hari666krishna/DSA/tree/master/0735-asteroid-collision) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/hari666krishna/DSA/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/hari666krishna/DSA/tree/master/0867-transpose-matrix) |
 | [2460-apply-operations-to-an-array](https://github.com/hari666krishna/DSA/tree/master/2460-apply-operations-to-an-array) |
 ## Prime Factorization
