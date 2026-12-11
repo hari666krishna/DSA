@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/hari666krishna/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/hari666krishna/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/hari666krishna/DSA/tree/master/0085-maximal-rectangle) |
+| [0155-min-stack](https://github.com/hari666krishna/DSA/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/hari666krishna/DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/hari666krishna/DSA/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/hari666krishna/DSA/tree/master/0735-asteroid-collision) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/hari666krishna/DSA/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/hari666krishna/DSA/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
